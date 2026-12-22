@@ -1,8 +1,8 @@
 # Pinger for macOS
 
-Native Swift menu bar client for [Pinger](https://usepinger.com). It sends a heartbeat
-(POST https://usepinger.com/api/v1/ping) on the interval configured for the device on the
-Pinger website, so Pinger can alert you when this Mac stops checking in.
+Native Swift menu bar Pinger client for [Pinger](https://usepinger.com). It sends a heartbeat
+(POST https://ping.usepinger.com/v1/ping) on the interval configured for the device on the
+Pinger website, so Pinger can send you notifications when this Mac stops checking in.
 
 Requires macOS 14 or later.
 
@@ -30,7 +30,7 @@ Requires macOS 14 or later.
 
 Request:
 
-    POST https://usepinger.com/api/v1/ping
+    POST https://ping.usepinger.com/v1/ping
     Content-Type: application/json
     X-Device-Id: <deviceId>
     Authorization: Bearer <deviceId>

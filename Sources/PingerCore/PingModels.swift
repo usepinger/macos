@@ -1,10 +1,10 @@
 import Foundation
 
 /// Constants shared by the Pinger macOS client. These mirror the backend contract in
-/// POST https://usepinger.com/api/v1/ping and the Hubitat client.
+/// POST https://ping.usepinger.com/v1/ping and the Hubitat client.
 public enum PingerDefaults {
-    /// Heartbeat endpoint (Firebase Hosting rewrite to the ping function).
-    public static let pingURL = URL(string: "https://usepinger.com/api/v1/ping")!
+    /// Heartbeat endpoint on the dedicated ping subdomain.
+    public static let pingURL = URL(string: "https://ping.usepinger.com/v1/ping")!
     /// Value of the JSON "source" field sent by this client.
     public static let source = "macos"
     /// Interval used until the server returns pingIntervalSeconds.
@@ -16,7 +16,7 @@ public enum PingerDefaults {
     public static let requestTimeout: TimeInterval = 15
 }
 
-/// JSON body of POST /api/v1/ping.
+/// JSON body of POST /v1/ping.
 public struct PingRequestBody: Codable, Equatable, Sendable {
     public var deviceId: String
     public var source: String

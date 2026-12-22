@@ -14,7 +14,7 @@ final class PingClientTests: XCTestCase {
     func testRequestURLMethodHeadersAndBody() throws {
         let request = try makeClient().makeRequest(deviceId: "abc234def567")
 
-        XCTAssertEqual(request.url?.absoluteString, "https://usepinger.com/api/v1/ping")
+        XCTAssertEqual(request.url?.absoluteString, "https://ping.usepinger.com/v1/ping")
         XCTAssertEqual(request.httpMethod, "POST")
         XCTAssertEqual(request.value(forHTTPHeaderField: "Content-Type"), "application/json")
         XCTAssertEqual(request.value(forHTTPHeaderField: "X-Device-Id"), "abc234def567")
