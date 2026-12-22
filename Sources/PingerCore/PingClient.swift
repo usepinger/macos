@@ -22,7 +22,7 @@ public struct ClientInfo: Equatable, Sendable {
     }
 }
 
-/// Builds and sends POST /api/v1/ping requests and classifies the responses.
+/// Builds and sends POST /v1/ping requests and classifies the responses.
 public struct PingClient: Sendable {
     public let endpoint: URL
     public let clientInfo: ClientInfo
